@@ -114,6 +114,122 @@ a{color:inherit;}
 .tool-button.secondary{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);}
 .tool-button.secondary:hover{background:rgba(255,255,255,.22);}
 
+
+/* ───── Section headings ───── */
+  h2.section{
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    color: var(--navy);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 6px;
+    margin: 40px 0 18px;
+    display: flex; justify-content: space-between; align-items: baseline;
+  }
+  h2.section .num{
+    color: var(--burgundy);
+    margin-right: 6px;
+  }
+  h2.section .count{
+    font-size: 11px; font-weight: 400;
+    color: var(--muted); text-transform: none;
+    letter-spacing: 0; font-style: italic;
+  }
+
+  /* ───── Publication list ───── */
+  ol.pubs{
+    list-style: none;
+    margin: 0; padding: 0;
+    counter-reset: pub;
+  }
+  li.pub{
+    display: grid;
+    grid-template-columns: 58px 1fr;
+    column-gap: 18px;
+    padding: 14px 0 16px;
+    border-bottom: 1px dotted var(--line);
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  li.pub:last-child{ border-bottom: 0 }
+
+  /* Year block on left */
+  li.pub .year{
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    color: var(--year);
+    letter-spacing: .5px;
+    padding-top: 2px;
+    text-align: right;
+    border-right: 2px solid var(--year);
+    padding-right: 12px;
+    margin-right: 4px;
+    height: fit-content;
+  }
+
+  /* Main content */
+  li.pub .body{ min-width: 0 }
+
+  li.pub .authors{
+    font-size: 14.5px;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+  li.pub .authors .salem{
+    font-weight: 700;
+    color: var(--salem);
+  }
+
+  li.pub .title{
+    font-style: italic;
+    color: var(--navy);
+    font-size: 15px;
+    margin-bottom: 3px;
+    line-height: 1.4;
+  }
+
+  li.pub .venue{
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  li.pub .venue .details{
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* DOI link */
+  a.doi{
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    color: var(--doi);
+    text-decoration: none;
+    padding: 2px 8px 2px 6px;
+    border: 1px solid #c7d2fe;
+    border-radius: 4px;
+    background: #eef2ff;
+    transition: background .15s, border-color .15s;
+  }
+  a.doi:hover{
+    background: #dbe4ff;
+    border-color: var(--doi);
+    text-decoration: none;
+  }
+  a.doi svg{
+    flex-shrink: 0;
+    stroke: currentColor;
+  }
+
+
+
+	
 /* ============ HERO ============ */
 .hero{
     background:linear-gradient(135deg,var(--navy) 0%,var(--navy-3) 60%,#0e2f78 100%);
@@ -1042,91 +1158,443 @@ footer{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);colo
 
 
 			<!-- ================= JOURNALS ================= -->
-<h2 class="section"><span class="num">1.</span> Journal Articles <span class="count">— 9 records</span></h2>
+<h2 class="section">
+  <span><span class="num">1.</span>Journal Articles <span class="count">— 9 records</span></span>
+</h2>
+
 <ol class="pubs">
 
-<li><em>Gill, R.</em>, Kuzminykh, I., <strong><em>Salem, M.</em></strong>, Ghita, B. <strong class="highlight">(2026)</strong>. <i>Generative AI-Enabled Adaptive Learning Platform: How I Can Help You Pass Your Driving Test?</i>. <i>Artificial Intelligence in Education</i>. 2(1):17. <a class="doi-link" href="https://doi.org/10.1108/AIIE-05-2025-0088" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2026</div>
+  <div class="body">
+    <div class="authors">R. Gill, I. Kuzminykh, <b class="salem">M. Salem</b>, and B. Ghita</div>
+    <div class="title">“Generative AI-enabled adaptive learning platform: How I can help you pass your driving test?”</div>
+    <div class="venue">Artificial Intelligence in Education, <span class="details">vol. 2, no. 1, Art. no. 17. Emerald Publishing.</span></div>
+    <a class="doi" href="https://doi.org/10.1108/AIIE-05-2025-0088" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><em>Al-Tamimi, A.-K.</em>, Hewitt, L., Cameron, D., <strong><em>Salem, M.</em></strong>, Moemeni, A. <strong class="highlight">(2025)</strong>. <i>Challenges of Integrating Assistive Technologies and Robots with Embodied Intelligence in the Homes of Older People Living with Frailty</i>. <i>Applied Sciences</i>. 15(15):8415. <a class="doi-link" href="https://doi.org/10.3390/app15158415" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2025</div>
+  <div class="body">
+    <div class="authors">A.-K. Al-Tamimi, L. Hewitt, D. Cameron, <b class="salem">M. Salem</b>, and A. Moemeni</div>
+    <div class="title">“Challenges of integrating assistive technologies and robots with embodied intelligence in the homes of older people living with frailty”</div>
+    <div class="venue">Applied Sciences, <span class="details">vol. 15, no. 15, Art. no. 8415. MDPI.</span></div>
+    <a class="doi" href="https://doi.org/10.3390/app15158415" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Samara, K., Al-Tamimi, A.-K. <strong class="highlight">(2024)</strong>. <i>Navigating Challenges in Online Cybersecurity Education: Insights from Postgraduate Students and Prospects for a Standardized Framework</i>. <i>ACM Transactions on Computing Education</i>. 24(4):32. <a class="doi-link" href="https://doi.org/10.1145/3703163" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2024</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b>, K. Samara, and A.-K. Al-Tamimi</div>
+    <div class="title">“Navigating challenges in online cybersecurity education: Insights from postgraduate students and prospects for a standardized framework”</div>
+    <div class="venue">ACM Transactions on Computing Education, <span class="details">vol. 24, no. 4, Art. no. 32. ACM.</span></div>
+    <a class="doi" href="https://doi.org/10.1145/3703163" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><em>Alwada'n, T.</em>, Al-Tamimi, A.-K., Mohammad, A. H., <strong><em>Salem, M.</em></strong>, Muhammad, Y. <strong class="highlight">(2023)</strong>. <i>Dynamic Congestion Management System for Cloud Service Broker</i>. <i>International Journal of Electrical and Computer Engineering (IJECE)</i>. 13(1):872–883. <a class="doi-link" href="https://doi.org/10.11591/ijece.v13i1.pp872-883" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2023</div>
+  <div class="body">
+    <div class="authors">T. Alwada’n, A.-K. Al-Tamimi, A. H. Mohammad, <b class="salem">M. Salem</b>, and Y. Muhammad</div>
+    <div class="title">“Dynamic congestion management system for cloud service broker”</div>
+    <div class="venue">International Journal of Electrical and Computer Engineering (IJECE), <span class="details">vol. 13, no. 1, pp. 872–883.</span></div>
+    <a class="doi" href="https://doi.org/10.11591/ijece.v13i1.pp872-883" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Al-Tamimi, A.-K. <strong class="highlight">(2022)</strong>. <i>A Novel Threat Intelligence Detection Model Using Neural Networks</i>. <i>IEEE Access</i>. 10:131229–131245. <a class="doi-link" href="https://doi.org/10.1109/ACCESS.2022.3229495" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2022</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and A.-K. Al-Tamimi</div>
+    <div class="title">“A novel threat intelligence detection model using neural networks”</div>
+    <div class="venue">IEEE Access, <span class="details">vol. 10, pp. 131,229–131,245.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/ACCESS.2022.3229495" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><em>Manasrah, A. M.</em>, Abu Nasir, M., <strong><em>Salem, M.</em></strong> <strong class="highlight">(2020)</strong>. <i>A Privacy-Preserving Multi-Keyword Search Approach in Cloud Computing</i>. <i>Soft Computing</i>. 24(8):5609–5631. <a class="doi-link" href="https://doi.org/10.1007/s00500-019-04033-z" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2020</div>
+  <div class="body">
+    <div class="authors">A. M. Manasrah, M. Abu Nasir, and <b class="salem">M. Salem</b></div>
+    <div class="title">“A privacy-preserving multi-keyword search approach in cloud computing”</div>
+    <div class="venue">Soft Computing, <span class="details">vol. 24, no. 8, pp. 5609–5631. Springer.</span></div>
+    <a class="doi" href="https://doi.org/10.1007/s00500-019-04033-z" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Samara, K., Aldhaheri, M. S. <strong class="highlight">(2019)</strong>. <i>A Novel Integrated Framework for Securing Online Instructor–Student Communication</i>. <i>International Journal of Grid and Utility Computing</i>. 10(1):42–52. <a class="doi-link" href="https://doi.org/10.1504/IJGUC.2019.097229" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2019</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b>, K. Samara, and M. S. Aldhaheri</div>
+    <div class="title">“A novel integrated framework for securing online instructor–student communication”</div>
+    <div class="venue">International Journal of Grid and Utility Computing, <span class="details">vol. 10, no. 1, pp. 42–52. Inderscience.</span></div>
+    <a class="doi" href="https://doi.org/10.1504/IJGUC.2019.097229" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Buehler, U. <strong class="highlight">(2014)</strong>. <i>Transforming Voluminous Data Flow into Continuous Connection Vectors for IDS</i>. <i>International Journal of Internet Technology and Secured Transactions</i>. 8:307–326. <a class="doi-link" href="https://doi.org/10.1504/IJITST.2014.068710" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2014</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and U. Buehler</div>
+    <div class="title">“Transforming voluminous data flow into continuous connection vectors for IDS”</div>
+    <div class="venue">International Journal of Internet Technology and Secured Transactions, <span class="details">vol. 8, pp. 307–326. Inderscience.</span></div>
+    <a class="doi" href="https://doi.org/10.1504/IJITST.2014.068710" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Buehler, U. <strong class="highlight">(2012)</strong>. <i>Mining Techniques in Network Security to Enhance Intrusion Detection Systems</i>. <i>International Journal of Network Security &amp; Its Applications (IJNSA)</i>. 4(6). <a class="doi-link" href="https://doi.org/10.48550/arXiv.1212.2414" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2012</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and U. Buehler</div>
+    <div class="title">“Mining techniques in network security to enhance intrusion detection systems”</div>
+    <div class="venue">International Journal of Network Security &amp; Its Applications (IJNSA), <span class="details">vol. 4, no. 6.</span></div>
+    <a class="doi" href="https://doi.org/10.48550/arXiv.1212.2414" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
 </ol>
 
 <!-- ================= CONFERENCES ================= -->
-<h2 class="section"><span class="num">2.</span> Conference Papers <span class="count">— 16 records</span></h2>
+<h2 class="section">
+  <span><span class="num">2.</span>Conference Papers <span class="count">— 16 records</span></span>
+</h2>
+
 <ol class="pubs">
 
-<li><em>Al Tamimi, A.-K.</em>, <strong><em>Salem, M.</em></strong>, Alwada'n, T., Rodan, A. <strong class="highlight">(2025)</strong>. <i>The Power of the Gram: Leveraging Instagram for Effective Communication in Higher Education</i>. <i>The International Social Media for Learning in Higher Education Conference (SocMedHE24)</i>. Sheffield Hallam University. <a class="doi-link" href="https://shura.shu.ac.uk/id/eprint/35619" target="_blank" rel="noopener" title="Open paper">🔗</a></li>
+<li class="pub">
+  <div class="year">2025</div>
+  <div class="body">
+    <div class="authors">A.-K. Al Tamimi, <b class="salem">M. Salem</b>, T. Alwada’n, and A. Rodan</div>
+    <div class="title">“The power of the Gram: Leveraging Instagram for effective communication in higher education”</div>
+    <div class="venue">The International Social Media for Learning in Higher Education Conference (SocMedHE24), <span class="details">Sheffield Hallam University.</span></div>
+    <a class="doi" href="https://shura.shu.ac.uk/id/eprint/35619" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      Paper
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Mrian, M. <strong class="highlight">(2025)</strong>. <i>AI-Driven Penetration Testing: Automating Exploits with LLMs and Metasploit — a VSFTPD Case Study</i>. <i>2025 International Conference on New Trends in Computing Sciences (ICTCS)</i>. pp. 89–96. <a class="doi-link" href="https://doi.org/10.1109/ICTCS65341.2025.10989363" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2025</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and M. Mrian</div>
+    <div class="title">“AI-driven penetration testing: Automating exploits with LLMs and Metasploit — a VSFTPD case study”</div>
+    <div class="venue">2025 International Conference on New Trends in Computing Sciences (ICTCS), <span class="details">pp. 89–96. IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/ICTCS65341.2025.10989363" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><em>Tepe, U.</em>, Kuzminykh, I., Xiao, H., <strong><em>Salem, M.</em></strong> <strong class="highlight">(2025)</strong>. <i>AI-Enabled Adaptive Learning Platform CryptoQuiz for Learning Cybersecurity</i>. <i>Annual Conference on Advances in Cyber Security Education</i>. pp. 243–263. <a class="doi-link" href="https://doi.org/10.1007/978-3-032-15105-6_12" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2025</div>
+  <div class="body">
+    <div class="authors">U. Tepe, I. Kuzminykh, H. Xiao, and <b class="salem">M. Salem</b></div>
+    <div class="title">“AI-enabled adaptive learning platform CryptoQuiz for learning cybersecurity”</div>
+    <div class="venue">Annual Conference on Advances in Cyber Security Education, <span class="details">pp. 243–263. Springer Nature Switzerland, Cham.</span></div>
+    <a class="doi" href="https://doi.org/10.1007/978-3-032-15105-6_12" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Al-Tamimi, A.-K. <strong class="highlight">(2025)</strong>. <i>OpenLLMs for Malware Threat Intel: A MITRE ATT&amp;CK Analysis</i>. <i>2025 IEEE/ACS 22nd International Conference on Computer Systems and Applications (AICCSA)</i>. <a class="doi-link" href="https://doi.org/10.1109/AICCSA66935.2025.11315230" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2025</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and A.-K. Al-Tamimi</div>
+    <div class="title">“OpenLLMs for malware threat intel: A MITRE ATT&amp;CK analysis”</div>
+    <div class="venue">2025 IEEE/ACS 22nd International Conference on Computer Systems and Applications (AICCSA), <span class="details">IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/AICCSA66935.2025.11315230" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong> <strong class="highlight">(2025)</strong>. <i>Redefining Threat Intelligence: How LLMs Revolutionize Malware Detection</i>. <i>2025 5th International Conference on Electrical, Computer and Energy Technologies (ICECET)</i>. <a class="doi-link" href="https://doi.org/10.1109/ICECET63943.2025.11472271" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2025</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b></div>
+    <div class="title">“Redefining threat intelligence: How LLMs revolutionize malware detection”</div>
+    <div class="venue">2025 5th International Conference on Electrical, Computer and Energy Technologies (ICECET), <span class="details">IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/ICECET63943.2025.11472271" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Samara, K., Pray, J., Hussein, M. <strong class="highlight">(2024)</strong>. <i>Evaluating the Effectiveness of Online Cybersecurity Program in Higher Education</i>. <i>2024 IEEE Global Engineering Education Conference (EDUCON)</i>. <a class="doi-link" href="https://doi.org/10.1109/EDUCON60312.2024.10578833" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2024</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b>, K. Samara, J. Pray, and M. Hussein</div>
+    <div class="title">“Evaluating the effectiveness of online cybersecurity program in higher education”</div>
+    <div class="venue">2024 IEEE Global Engineering Education Conference (EDUCON), <span class="details">IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/EDUCON60312.2024.10578833" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong> <strong class="highlight">(2020)</strong>. <i>Blockchain-Based Authentication Approach for Securing Transportation System</i>. <i>International Symposium on Intelligent Computing Systems (ISICS 2020)</i>. pp. 55–64. <a class="doi-link" href="https://doi.org/10.1007/978-3-030-43364-2_6" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2020</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b></div>
+    <div class="title">“Blockchain-based authentication approach for securing transportation system”</div>
+    <div class="venue">International Symposium on Intelligent Computing Systems (ISICS 2020), <span class="details">pp. 55–64. Springer International Publishing, Cham.</span></div>
+    <a class="doi" href="https://doi.org/10.1007/978-3-030-43364-2_6" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><em>Al-Tamimi, A.-K.</em>, <strong><em>Salem, M.</em></strong>, Al-Alami, A. <strong class="highlight">(2020)</strong>. <i>On the Use of Feature Selection for Music Genre Classification</i>. <i>2020 Seventh International Conference on Information Technology Trends (ITT)</i>. <a class="doi-link" href="https://doi.org/10.1109/ITT51279.2020.9320778" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2020</div>
+  <div class="body">
+    <div class="authors">A.-K. Al-Tamimi, <b class="salem">M. Salem</b>, and A. Al-Alami</div>
+    <div class="title">“On the use of feature selection for music genre classification”</div>
+    <div class="venue">2020 Seventh International Conference on Information Technology Trends (ITT), <span class="details">IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/ITT51279.2020.9320778" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Mohammed, M. <strong class="highlight">(2019)</strong>. <i>Feasibility Approach Based on SecMonet Framework to Protect Networks from Advanced Persistent Threat Attacks</i>. <i>International Conference on Emerging Internetworking, Data &amp; Web Technologies (EIDWT-2019)</i>. pp. 333–343. <a class="doi-link" href="https://doi.org/10.1007/978-3-030-12839-5_30" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2019</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and M. Mohammed</div>
+    <div class="title">“Feasibility approach based on SecMonet framework to protect networks from advanced persistent threat attacks”</div>
+    <div class="venue">International Conference on Emerging Internetworking, Data &amp; Web Technologies (EIDWT-2019), <span class="details">pp. 333–343. Springer International Publishing, Cham.</span></div>
+    <a class="doi" href="https://doi.org/10.1007/978-3-030-12839-5_30" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Mohammed, M., Rodan, A. <strong class="highlight">(2019)</strong>. <i>Security Approach for In-Vehicle Networking Using Blockchain Technology</i>. <i>International Conference on Emerging Internetworking, Data &amp; Web Technologies (EIDWT-2019)</i>. pp. 504–515. <a class="doi-link" href="https://doi.org/10.1007/978-3-030-12839-5_47" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2019</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b>, M. Mohammed, and A. Rodan</div>
+    <div class="title">“Security approach for in-vehicle networking using blockchain technology”</div>
+    <div class="venue">International Conference on Emerging Internetworking, Data &amp; Web Technologies (EIDWT-2019), <span class="details">pp. 504–515. Springer International Publishing, Cham.</span></div>
+    <a class="doi" href="https://doi.org/10.1007/978-3-030-12839-5_47" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><em>Hassan, D.</em>, Rodan, A., <strong><em>Salem, M.</em></strong>, Mohammad, M. <strong class="highlight">(2019)</strong>. <i>Comparative Study of Using Data Mining Techniques for Bank Telemarketing Data</i>. <i>2019 Sixth HCT Information Technology Trends (ITT)</i>. pp. 177–181. <a class="doi-link" href="https://doi.org/10.1109/ITT48889.2019.9075123" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2019</div>
+  <div class="body">
+    <div class="authors">D. Hassan, A. Rodan, <b class="salem">M. Salem</b>, and M. Mohammad</div>
+    <div class="title">“Comparative study of using data mining techniques for bank telemarketing data”</div>
+    <div class="venue">2019 Sixth HCT Information Technology Trends (ITT), <span class="details">pp. 177–181. IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/ITT48889.2019.9075123" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><em>Shawabkeh, A.</em>, Al-Beqain, F., Redan, A., <strong><em>Salem, M.</em></strong> <strong class="highlight">(2018)</strong>. <i>Benzene Air Pollution Monitoring Model Using ANN and SVM</i>. <i>2018 Fifth HCT Information Technology Trends (ITT)</i>. pp. 197–204. <a class="doi-link" href="https://doi.org/10.1109/CTIT.2018.8649497" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2018</div>
+  <div class="body">
+    <div class="authors">A. Shawabkeh, F. Al-Beqain, A. Redan, and <b class="salem">M. Salem</b></div>
+    <div class="title">“Benzene air pollution monitoring model using ANN and SVM”</div>
+    <div class="venue">2018 Fifth HCT Information Technology Trends (ITT), <span class="details">pp. 197–204. IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/CTIT.2018.8649497" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Samara, K., Aldhaheri, M. S. <strong class="highlight">(2017)</strong>. <i>A Secure Heuristic Framework for Online Instructor–Student Advising</i>. <i>2017 Fourth HCT Information Technology Trends (ITT)</i>. pp. 39–44. <a class="doi-link" href="https://doi.org/10.1109/CTIT.2017.8259564" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2017</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b>, K. Samara, and M. S. Aldhaheri</div>
+    <div class="title">“A secure heuristic framework for online instructor–student advising”</div>
+    <div class="venue">2017 Fourth HCT Information Technology Trends (ITT), <span class="details">pp. 39–44. IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/CTIT.2017.8259564" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Buehler, U., Reissmann, S. <strong class="highlight">(2014)</strong>. <i>Persistent Dataset Generation Using Real-Time Operative Framework</i>. <i>IEEE International Conference on Computing, Networking and Communications (ICNC)</i>. pp. 1023–1027. <a class="doi-link" href="https://doi.org/10.1109/ICCNC.2014.6785478" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2014</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b>, U. Buehler, and S. Reissmann</div>
+    <div class="title">“Persistent dataset generation using real-time operative framework”</div>
+    <div class="venue">IEEE International Conference on Computing, Networking and Communications (ICNC), <span class="details">pp. 1023–1027. IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/ICCNC.2014.6785478" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Buehler, U. <strong class="highlight">(2013)</strong>. <i>An Enhanced GHSOM for IDS</i>. <i>2013 IEEE International Conference on Systems, Man, and Cybernetics (SMC)</i>. pp. 1138–1143. <a class="doi-link" href="https://doi.org/10.1109/SMC.2013.198" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2013</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and U. Buehler</div>
+    <div class="title">“An enhanced GHSOM for IDS”</div>
+    <div class="venue">2013 IEEE International Conference on Systems, Man, and Cybernetics (SMC), <span class="details">pp. 1138–1143. IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/SMC.2013.198" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Buehler, U. <strong class="highlight">(2013)</strong>. <i>Reinforcing Network Security by Converting Massive Data Flow to Continuous Connections for IDS</i>. <i>8th International Conference for Internet Technology and Secured Transactions (ICITST-2013)</i>. pp. 570–575. <a class="doi-link" href="https://doi.org/10.1109/ICITST.2013.6750267" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2013</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and U. Buehler</div>
+    <div class="title">“Reinforcing network security by converting massive data flow to continuous connections for IDS”</div>
+    <div class="venue">8th International Conference for Internet Technology and Secured Transactions (ICITST-2013), <span class="details">pp. 570–575. IEEE.</span></div>
+    <a class="doi" href="https://doi.org/10.1109/ICITST.2013.6750267" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
 </ol>
 
 <!-- ================= BOOK CHAPTERS ================= -->
-<h2 class="section"><span class="num">3.</span> Book Chapters <span class="count">— 2 records</span></h2>
+<h2 class="section">
+  <span><span class="num">3.</span>Book Chapters <span class="count">— 2 records</span></span>
+</h2>
+
 <ol class="pubs">
 
-<li><em>Abdennadher, S.</em>, <strong><em>Salem, M.</em></strong>, Alkaabi, S. A. S., Alshebli, A. S. <strong class="highlight">(2022)</strong>. <i>Feasibility and Exploratory Study of Implementing the Blockchain Technology in the UAE Financial Markets</i>. <i>Contemporary Research in Accounting and Finance: Case Studies from the MENA Region</i>. pp. 273–294. <a class="doi-link" href="https://doi.org/10.1007/978-981-16-8267-4_12" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2022</div>
+  <div class="body">
+    <div class="authors">S. Abdennadher, <b class="salem">M. Salem</b>, S. A. S. Alkaabi, and A. S. Alshebli</div>
+    <div class="title">“Feasibility and exploratory study of implementing the blockchain technology in the UAE financial markets”</div>
+    <div class="venue">Contemporary Research in Accounting and Finance: Case Studies from the MENA Region, <span class="details">pp. 273–294. Springer Nature Singapore.</span></div>
+    <a class="doi" href="https://doi.org/10.1007/978-981-16-8267-4_12" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Bühler, U., Reißmann, S. <strong class="highlight">(2012)</strong>. <i>Improved Feature Selection Method Using SBS-IG-Plus</i>. <i>Future of Trust in Computing</i>. p. 352. <a class="doi-link" href="https://doi.org/10.1007/978-3-8348-8652-1_31" target="_blank" rel="noopener" title="Open DOI">🔗</a></li>
+<li class="pub">
+  <div class="year">2012</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b>, U. Bühler, and S. Reißmann</div>
+    <div class="title">“Improved feature selection method using SBS-IG-Plus”</div>
+    <div class="venue">Future of Trust in Computing, <span class="details">p. 352.</span></div>
+    <a class="doi" href="https://doi.org/10.1007/978-3-8348-8652-1_31" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+  </div>
+</li>
 
 </ol>
 
 <!-- ================= OTHER OUTPUTS ================= -->
-<h2 class="section"><span class="num">4.</span> Other Outputs <span class="count">— 4 records</span></h2>
+<h2 class="section">
+  <span><span class="num">4.</span>Other Outputs <span class="count">— 4 records</span></span>
+</h2>
+
 <ol class="pubs">
 
-<li><strong><em>Salem, M.</em></strong> <strong class="highlight">(2024)</strong>. <i>Enhancing Equality, Diversity, and Inclusion in Online Cybersecurity Education: A Multi-Layered Approach</i>. Working paper / position paper. <a class="doi-link" href="https://kclpure.kcl.ac.uk/portal/en/publications/enhancing-equality-diversity-and-inclusion-in-online-cybersecurit/" target="_blank" rel="noopener" title="Open paper">🔗</a></li>
+<li class="pub">
+  <div class="year">2024</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b></div>
+    <div class="title">“Enhancing equality, diversity, and inclusion in online cybersecurity education: A multi-layered approach”</div>
+    <div class="venue">Working paper / position paper.</div>
+    <a class="doi" href="https://kclpure.kcl.ac.uk/portal/en/publications/enhancing-equality-diversity-and-inclusion-in-online-cybersecurit/" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      Link
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong> <strong class="highlight">(2014)</strong>. <i>Adaptive Real-Time Anomaly-Based Intrusion Detection Using Data Mining and Machine Learning Techniques</i>. Doctoral dissertation, Universität Kassel. <a class="doi-link" href="https://kobra.uni-kassel.de/items/caa25340-9072-4f28-88cf-0866ded0cfc5" target="_blank" rel="noopener" title="Open dissertation">🔗</a></li>
+<li class="pub">
+  <div class="year">2014</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b></div>
+    <div class="title">“Adaptive real-time anomaly-based intrusion detection using data mining and machine learning techniques”</div>
+    <div class="venue">Doctoral dissertation, <span class="details">KOBRA Universität Kassel.</span></div>
+    <a class="doi" href="https://kobra.uni-kassel.de/items/caa25340-9072-4f28-88cf-0866ded0cfc5" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      Link
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong> <strong class="highlight">(2014)</strong>. <i>A Comprehensive Model for Revealing Anomaly in Network Data Flow</i>. Research report. <a class="doi-link" href="https://www.academia.edu/download/80328198/913.pdf" target="_blank" rel="noopener" title="Open paper">🔗</a></li>
+<li class="pub">
+  <div class="year">2014</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b></div>
+    <div class="title">“A comprehensive model for revealing anomaly in network data flow”</div>
+    <div class="venue">Research report.</div>
+    <a class="doi" href="https://www.academia.edu/download/80328198/913.pdf" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      Link
+    </a>
+  </div>
+</li>
 
-<li><strong><em>Salem, M.</em></strong>, Buehler, U. <strong class="highlight">(2012)</strong>. <i>A Novel Dependability Model to Define Normal Network Behavior</i>. Technical report. <a class="doi-link" href="https://www.academia.edu/download/66843544/immm_2012_1_30_20087.pdf" target="_blank" rel="noopener" title="Open paper">🔗</a></li>
+<li class="pub">
+  <div class="year">2012</div>
+  <div class="body">
+    <div class="authors"><b class="salem">M. Salem</b> and U. Buehler</div>
+    <div class="title">“A novel dependability model to define normal network behavior”</div>
+    <div class="venue">Technical report.</div>
+    <a class="doi" href="https://www.academia.edu/download/66843544/immm_2012_1_30_20087.pdf" target="_blank" rel="noopener">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      Link
+    </a>
+  </div>
+</li>
 
 </ol>
-
 
 
 
