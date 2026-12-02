@@ -115,6 +115,8 @@ a{color:inherit;}
 .tool-button.secondary:hover{background:rgba(255,255,255,.22);}
 
 
+
+
 /* ───── Section headings ───── */
   h2.section{
     font-family: "Segoe UI", system-ui, sans-serif;
@@ -228,6 +230,216 @@ a{color:inherit;}
   }
 
 
+
+
+/* ============================================================
+   PROJECTS SECTION — self-contained styles
+   Scoped under .projects-section so it does not clash with
+   the rest of your personal site.
+   ============================================================ */
+
+.projects-section {
+  /* colours — change these to match your site if you like */
+  --ps-navy:      #10243a;
+  --ps-burgundy:  #7a1f2b;
+  --ps-line:      #d8d3c7;
+  --ps-ink:       #1c1f26;
+  --ps-muted:     #5a6477;
+
+  --ps-active:    #1d6b3c;  --ps-active-bg: #e6f2ea;
+  --ps-review:    #8a5a10;  --ps-review-bg: #fbf0dc;
+  --ps-soon:      #1d4ed8;  --ps-soon-bg:   #e6ecfb;
+  --ps-done:      #4a5260;  --ps-done-bg:   #eef0f3;
+
+  font-family: Georgia, Cambria, "Times New Roman", serif;
+  color: var(--ps-ink);
+  line-height: 1.7;
+}
+
+/* ── Section heading ── */
+.projects-section h2.section {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  color: var(--ps-navy);
+  border-bottom: 1px solid var(--ps-line);
+  padding-bottom: 6px;
+  margin: 40px 0 18px;
+}
+
+/* ── Project card ── */
+.projects-section .project-block {
+  border: 1px solid var(--ps-line);
+  border-top: 3px solid var(--ps-navy);
+  background: #fff;
+  padding: 20px 26px 22px;
+  margin: 0 0 22px;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.projects-section .project-block h3 {
+  font-family: Georgia, Cambria, serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ps-navy);
+  letter-spacing: .2px;
+  margin: 0 0 10px;
+}
+.projects-section .project-block h3 .pnum {
+  display: inline-block;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ps-burgundy);
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.projects-section .project-block p {
+  margin: 4px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.projects-section .project-block p strong {
+  color: var(--ps-navy);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  margin-right: 4px;
+}
+.projects-section .project-block ul {
+  margin: 10px 0 2px;
+  padding-left: 22px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.projects-section .project-block ul li {
+  margin: 4px 0;
+}
+.projects-section .project-block ul li strong {
+  color: var(--ps-navy);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .4px;
+}
+
+/* ── Status badges ── */
+.projects-section .status {
+  display: inline-block;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  padding: 2px 9px;
+  border-radius: 3px;
+  margin-left: 8px;
+  vertical-align: 2px;
+}
+.projects-section .status.active { color: var(--ps-active); background: var(--ps-active-bg); }
+.projects-section .status.review { color: var(--ps-review); background: var(--ps-review-bg); }
+.projects-section .status.soon   { color: var(--ps-soon);   background: var(--ps-soon-bg);   }
+.projects-section .status.done   { color: var(--ps-done);   background: var(--ps-done-bg);   }
+
+/* ── Summary table ── */
+.projects-section table.summary {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0 8px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 12.5px;
+  page-break-inside: avoid;
+}
+.projects-section table.summary caption {
+  caption-side: top;
+  text-align: left;
+  font-size: 12px;
+  font-style: italic;
+  color: var(--ps-muted);
+  padding-bottom: 6px;
+}
+.projects-section table.summary th,
+.projects-section table.summary td {
+  border-top: 1px solid var(--ps-line);
+  border-bottom: 1px solid var(--ps-line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.projects-section table.summary thead th {
+  background: #f4f2ed;
+  color: var(--ps-navy);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.projects-section table.summary tbody tr:last-child td {
+  border-bottom: 2px solid var(--ps-navy);
+}
+.projects-section table.summary td.num {
+  font-family: "Consolas", monospace;
+  font-weight: 700;
+  color: var(--ps-burgundy);
+  width: 28px;
+}
+
+/* Stats bar inside the projects section */
+.projects-section .stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 32px 0 0;
+  padding: 22px 12px;
+  background: #f4f2ed;
+  border: 1px solid var(--ps-line);
+  border-radius: 10px;
+}
+.projects-section .stats > div {
+  flex: 0 0 auto;
+  padding: 0 26px;
+  text-align: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 12px;
+  color: var(--ps-muted);
+  letter-spacing: .3px;
+  border-right: 1px solid var(--ps-line);
+}
+.projects-section .stats > div:last-child {
+  border-right: 0;
+}
+.projects-section .stats strong {
+  display: block;
+  font-family: Georgia, Cambria, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ps-navy);
+  line-height: 1.15;
+  margin-bottom: 3px;
+}
+
+@media print {
+  .projects-section .project-block {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    padding: 12pt 16pt;
+  }
+  .projects-section .project-block h3 { font-size: 12pt; }
+  .projects-section .project-block p,
+  .projects-section .project-block ul { font-size: 10pt; }
+  .projects-section h2.section {
+    page-break-after: avoid;
+    break-after: avoid-page;
+  }
+}
 
 	
 /* ============ HERO ============ */
@@ -748,113 +960,277 @@ footer{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);colo
                 </ul>
             </section>
 
-            <section id="projects">
-                <h2><i class="fas fa-flask"></i> Selected Research Projects</h2>
-                <div class="project-block">
-                    <h3>King's Undergraduate Research Fellowship</h3>
-                    <p><strong>Institution:</strong> King's College London</p>
-                    <p><strong>Period:</strong> July 2023 &amp; July 2024</p>
-                    <p><strong>Role:</strong> Principal Investigator</p>
-                    <ul>
-                        <li>Supervised undergraduate and postgraduate cybersecurity research fellows.</li>
-                        <li>Coordinated multiple student-led cybersecurity investigations and publications.</li>
-                        <li><strong>Budget:</strong> £10,000</li>
-                    </ul>
-                </div>
-                <hr class="fancy-line">
-                <div class="project-block">
-                    <h3>Evaluating the Effectiveness of Online Cybersecurity Programs</h3>
-                    <p><strong>Institution:</strong> King's College London</p>
-                    <p><strong>Period:</strong> May 2023 – Feb 2024</p>
-                    <p><strong>Role:</strong> Principal Investigator</p>
-                    <ul>
-                        <li>Assessed online cybersecurity programs from a career-readiness perspective.</li>
-                        <li>Bridged academic outcomes with practical industry demands for cybersecurity professionals.</li>
-                        <li><strong>Budget:</strong> £5,000</li>
-                    </ul>
-                </div>
-                <hr class="fancy-line">
-                <div class="project-block">
-                    <h3>CIREI – Smart Middleware for Assistive Robots in Frail Elderly Homes</h3>
-                    <p><strong>Funding:</strong> UKRI EMERGENCE | King's College London</p>
-                    <p><strong>Period:</strong> 2023 – 2024</p>
-                    <p><strong>Role:</strong> Co-Investigator</p>
-                    <ul>
-                        <li>Built secure middleware architecture integrating IoT/robotics in home healthcare.</li>
-                        <li>Advanced smart-home cybersecurity for vulnerable populations.</li>
-                        <li><strong>Budget:</strong> £80,000</li>
-                    </ul>
-                </div>
-                <hr class="fancy-line">
-                <div class="project-block">
-                    <h3>Cybersecurity Training Program – Qatar Central Bank</h3>
-                    <p><strong>Institution:</strong> King's College London &amp; Qatar Central Bank</p>
-                    <p><strong>Period:</strong> 2023</p>
-                    <p><strong>Role:</strong> Lead Instructor &amp; Program Designer</p>
-                    <ul>
-                        <li>Developed executive training on advanced cyber threats and response.</li>
-                        <li>Delivered real-world simulation-based modules to regulators and analysts.</li>
-                        <li><strong>Budget:</strong> Confidential</li>
-                    </ul>
-                </div>
-                <hr class="fancy-line">
-                <div class="project-block">
-                    <h3>Blockchain for Financial Market Infrastructure – UAE</h3>
-                    <p><strong>Institution:</strong> Higher Colleges of Technology</p>
-                    <p><strong>Period:</strong> 2020 – 2022</p>
-                    <p><strong>Role:</strong> Principal Investigator</p>
-                    <ul>
-                        <li>Explored blockchain-driven clearing and settlement systems for UAE financial markets.</li>
-                        <li>Proposed technical model for end-to-end digital transactions.</li>
-                        <li><strong>Budget:</strong> AED 200,000</li>
-                    </ul>
-                </div>
-                <hr class="fancy-line">
-                <div class="project-block">
-                    <h3>UAE-STUB – Securing Transportation Using Blockchain</h3>
-                    <p><strong>Institution:</strong> Higher Colleges of Technology</p>
-                    <p><strong>Period:</strong> 2019 – 2020</p>
-                    <p><strong>Role:</strong> Principal Investigator</p>
-                    <ul>
-                        <li>Developed blockchain-based vehicle monitoring for malicious activity detection.</li>
-                        <li><strong>Budget:</strong> AED 5,000</li>
-                    </ul>
-                </div>
-                <hr class="fancy-line">
-                <div class="project-block">
-                    <h3>Blockchain in Trading &amp; Clearing – Abu Dhabi Securities Exchange</h3>
-                    <p><strong>Institution:</strong> Higher Colleges of Technology</p>
-                    <p><strong>Period:</strong> 2019</p>
-                    <p><strong>Role:</strong> Co-Investigator</p>
-                    <ul>
-                        <li>Investigated blockchain use cases for national stock exchange operations.</li>
-                        <li><strong>Budget:</strong> AED 200,000</li>
-                    </ul>
-                </div>
-                <hr class="fancy-line">
-                <div class="project-block">
-                    <h3>IntErA – Intelligent Detection of Cyber-Attacks on IT Infrastructures</h3>
-                    <p><strong>Institution:</strong> Kassel University (Germany)</p>
-                    <p><strong>Period:</strong> 2014 – 2017</p>
-                    <p><strong>Role:</strong> Principal Investigator</p>
-                    <ul>
-                        <li>Secured €400K funding from the German Ministry for adaptive intrusion detection research.</li>
-                        <li>Proposed and built a prototype for pattern-based anomaly detection.</li>
-                        <li><strong>Budget:</strong> €400,000</li>
-                    </ul>
-                </div>
-                <hr class="fancy-line">
-                <div class="project-block">
-                    <h3>SecMonet – Research Project in Network Security</h3>
-                    <p><strong>Institution:</strong> Kassel University (Germany)</p>
-                    <p><strong>Period:</strong> 2011 – 2014</p>
-                    <p><strong>Role:</strong> Principal Researcher</p>
-                    <ul>
-                        <li>Designed adaptive intrusion detection using ML and feature selection techniques.</li>
-                        <li>Organized multiple international dissemination workshops and collaborations.</li>
-                        <li><strong>Budget:</strong> €370,000</li>
-                    </ul>
-                </div>
+            <section id="projects" class="projects-section">
+
+<!-- ============ PROJECT 1 ============ -->
+<h2 class="section">Major Research Projects <span class="count">— 11 records</span></h2>
+<div class="project-block">
+  <h3><span class="pnum">Project 1</span>Hayat-Guard: A Sovereign Bilingual Edge-GenAI Framework for Safe AI-Assisted Healthcare in Qatar <span class="status review">Under Review</span></h3>
+  <p><strong>Funding:</strong> Qatar Research, Development and Innovation (QRDI) Council — Competitive Research Grant. Total award value: $350K (submitted 2026).</p>
+  <p><strong>Institution:</strong> Hamad Medical Corporation (HMC), Qatar — clinical partners providing domain expertise, patient data governance oversight, and trial infrastructure for diabetic patient cohorts.</p>
+  <p><strong>Period:</strong> Submitted 2026; proposed duration 24 months.</p>
+  <p><strong>Role:</strong> Lead Principal Investigator (LPI). Responsible for overall technical leadership, LLM architecture design, security hardening, and clinical validation methodology.</p>
+  <ul>
+    <li>Validated National Bilingual AI Safeguarding Framework with governance policy and runtime safety validators for clinical GenAI deployment.</li>
+    <li>Comparative benchmarking report of Arabic-capable LLMs (including Fanar) on clinical concordance, hallucination rate, dialect robustness, and sovereign deployability.</li>
+    <li>Tested Edge-GenAI deployment blueprint (hardware, orchestration, monitoring) enabling zero patient data egress within HMC infrastructure.</li>
+    <li>Governed, de-identified evaluation dataset and clinician training materials for national adoption.</li>
+    <li>Clinical pilot results (n ≈ 120) demonstrating safety, usability, and patient outcomes, to be published in JAMIA, NEJM AI, and top-tier AI conferences.</li>
+    <li>Commercialization pathway for edge-based healthcare AI appliances and AI safety validation systems, licensable to regional and international digital health providers.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 2 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 2</span>Privacy and Safety of Teenagers Interacting with GenAI Chatbots <span class="status active">Active</span></h3>
+  <p><strong>Funding:</strong> King's College London — Doctoral Research Studentship (Department of Informatics). Ph.D. studentship (tuition + stipend, 4 years).</p>
+  <p><strong>Institution:</strong> King's College London, Department of Informatics.</p>
+  <p><strong>Period:</strong> October 2025 – September 2029 (48 months).</p>
+  <p><strong>Role:</strong> Primary Ph.D. Supervisor. Responsible for research design oversight, methodological guidance, ethical approval, publication strategy, and progress monitoring against milestones.</p>
+  <ul>
+    <li>Comprehensive literature review and research design approved by the King's College London Ethics Committee (2026).</li>
+    <li>Projected: peer-reviewed taxonomy of GenAI-specific adolescent harms (target venue: <em>ACM CHI</em> or <em>Journal of Adolescent Health</em>).</li>
+    <li>Projected: open-source Guardian-AI toolkit (classifier + safety RLHF dataset).</li>
+    <li>Projected: policy whitepaper for national cybersecurity and child protection agencies.</li>
+    <li>One Ph.D. researcher trained to completion in AI safety and human-centered cybersecurity.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 3 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 3</span>Automated Discovery of Critical Software Vulnerabilities Using Deep Learning and Program Analysis <span class="status soon">Starting Soon</span></h3>
+  <p><strong>Funding:</strong> Ph.D. Research Project (institutionally supported). Ph.D. studentship equivalent.</p>
+  <p><strong>Institution:</strong> King's College London.</p>
+  <p><strong>Period:</strong> 2026 – 2030 (48 months).</p>
+  <p><strong>Role:</strong> Primary Ph.D. Supervisor. Directing the research methodology, providing technical guidance on deep learning architectures for code analysis, and overseeing experimental validation.</p>
+  <ul>
+    <li>Novel LLM-augmented vulnerability discovery framework with empirical benchmarks against standard vulnerability datasets (SARD Juliet, NVD/CVE).</li>
+    <li>Open-source prototype tool for natural-language-driven code security analysis.</li>
+    <li>Publications in <em>IEEE Symposium on Security and Privacy (S&amp;P)</em>, <em>USENIX Security</em>, or <em>ACM CCS</em>.</li>
+    <li>One Ph.D. researcher trained in AI-driven software security.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 4 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 4</span>ASOCA: Agentic LLM Architectures for Autonomous Security Operations and Malware Threat Intelligence <span class="status active">Active</span></h3>
+  <p><strong>Funding:</strong> Internally supported research program (LJMU Oryx University). Time-funded; grant submissions in preparation for QRDI and QNRF.</p>
+  <p><strong>Institution:</strong> Oryx University and Malomatia Qatar (affiliate collaboration).</p>
+  <p><strong>Period:</strong> 2026 – Present (ongoing).</p>
+  <p><strong>Role:</strong> Lead Researcher and Principal Investigator. Responsible for overall conceptual framework, multi-agent architecture design, experimental methodology, and publication.</p>
+  <ul>
+    <li><strong>Automated threat intelligence report generation module:</strong> AI-driven pipeline for producing structured reports with executive summaries, technical details, and mitigation strategies from multi-source threat feeds.</li>
+    <li><strong>Real-time CVE monitoring and personalized vulnerability matching engine:</strong> tracks newly disclosed vulnerabilities and maps them to registered user technologies for tailored alerting.</li>
+    <li><strong>Centralized IOC aggregation and daily updating service:</strong> ensures timely access to actionable threat data within a unified platform.</li>
+    <li><strong>Unified CTI platform prototype</strong> integrating threat monitoring, reporting, and mitigation recommendation functions into a single operational environment, with grant proposals targeting QRDI and QNRF NPRP schemes in preparation.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 5 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 5</span>Strategic Research Capacity Building and Competitive Grant Portfolio Development <span class="status active">Active</span></h3>
+  <p><strong>Funding:</strong> QRDI. Total award value: $2,000,000+ in grant submissions (8 major proposals) within a six-month period. Career total research funding portfolio exceeds $2.4 million.</p>
+  <p><strong>Institution:</strong> LJMU Oryx University, Liverpool John Moores University, multiple Qatari and international partners.</p>
+  <p><strong>Period:</strong> 2026 – Present (ongoing).</p>
+  <p><strong>Role:</strong> Director of Research &amp; Knowledge Exchange. Institutional leadership responsibility for research strategy, grant pipeline management, proposal development oversight, and research ethics infrastructure.</p>
+  <ul>
+    <li>8 major competitive grant proposals submitted totaling $2M+ in requested funding.</li>
+    <li>Institutional research ethics framework, repository portal, and performance metrics dashboard designed and deployed.</li>
+    <li>Faculty masterclasses on competitive grant writing developed and delivered to academic staff.</li>
+    <li>60%+ year-on-year increase in Scopus-indexed institutional research outputs.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 6 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 6</span>CIREI: Smart Middleware for Integrating Assistive Technologies in Supportive Home Environments for Prefrail Older Adults <span class="status done">Completed</span></h3>
+  <p><strong>Funding:</strong> UKRI EMERGENCE — Research and Innovation Grant. Total award value: £80,000.</p>
+  <p><strong>Institution:</strong> UKRI EMERGENCE Network, healthcare providers, technology developers, and end-user stakeholder groups.</p>
+  <p><strong>Period:</strong> Until 31 July 2024 (completed).</p>
+  <p><strong>Role:</strong> Core Contributor — Security and Privacy Architecture Lead. Responsible for embedding privacy-by-design principles into the WISE-WARE middleware, ensuring end-to-end confidentiality, user-centric consent management, and resilience against unauthorized inference attacks across integrated IoT and assistive device ecosystems.</p>
+  <ul>
+    <li><strong>WISE-WARE middleware prototype:</strong> fully functional integration platform for heterogeneous COTS assistive devices, deployed and validated in smart home testbed environments.</li>
+    <li><strong>CIREI framework:</strong> comprehensive model for user-centered integration of assistive technologies in smart homes, informed by co-design workshop findings on usability, privacy, and adoption factors.</li>
+    <li><strong>Privacy-preserving data analytics pipeline:</strong> embedded privacy-by-design architecture ensuring end-to-end confidentiality and user-centric consent management for frailty monitoring data.</li>
+    <li><strong>Open-source deliverables:</strong> source code for CIREI and WISE-WARE middleware, workshop materials, detailed project documentation, and demonstration videos available via the project's GitHub repository.</li>
+    <li><strong>Policy and practice insights:</strong> evidence-based identification of barriers and facilitators to technology adoption among aging populations, contributing to national best practices for assistive technology deployment.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 7 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 7</span>Blockchain in Trading &amp; Clearing: Distributed Ledger Technology Use Cases for National Stock Exchange Operations <span class="status done">Completed</span></h3>
+  <p><strong>Funding:</strong> Abu Dhabi Securities Exchange (ADX) — Industry-Funded Research Grant. Total award value: AED 200,000.</p>
+  <p><strong>Institution:</strong> Higher Colleges of Technology (HCT), Abu Dhabi Securities Exchange (ADX).</p>
+  <p><strong>Period:</strong> 2019 (completed).</p>
+  <p><strong>Role:</strong> Co-Investigator. Contributed to the technical investigation of blockchain architectures for securities trading, clearing, and settlement workflows, with a focus on security, transparency, and operational integrity.</p>
+  <ul>
+    <li><strong>Technical feasibility report</strong> evaluating blockchain architectures for exchange trading, clearing, and settlement operations.</li>
+    <li><strong>Proof-of-concept DLT architecture</strong> for post-trade workflows, including smart contract-based clearing logic and settlement finality mechanisms.</li>
+    <li><strong>Security assessment</strong> comparing permissioned and permissionless ledger models for national financial market infrastructure.</li>
+    <li><strong>Recommendations report</strong> for ADX on DLT adoption pathways aligned with regulatory compliance and operational scalability requirements.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 8 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 8</span>King's Undergraduate Research Fellowship <span class="status done">Completed</span></h3>
+  <p><strong>Funding:</strong> King's College London — Internal Research Fellowship. Total award value: £10,000.</p>
+  <p><strong>Institution:</strong> King's College London.</p>
+  <p><strong>Period:</strong> July 2023 &amp; July 2024.</p>
+  <p><strong>Role:</strong> Principal Investigator.</p>
+  <ul>
+    <li>Supervised undergraduate and postgraduate cybersecurity research fellows.</li>
+    <li>Coordinated multiple student-led cybersecurity investigations and publications.</li>
+    <li><strong>Budget:</strong> £10,000.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 9 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 9</span>Evaluating the Effectiveness of Online Cybersecurity Programs <span class="status done">Completed</span></h3>
+  <p><strong>Funding:</strong> King's College London — Internal Research Grant. Total award value: £5,000.</p>
+  <p><strong>Institution:</strong> King's College London.</p>
+  <p><strong>Period:</strong> May 2023 – February 2024.</p>
+  <p><strong>Role:</strong> Principal Investigator.</p>
+  <ul>
+    <li>Assessed online cybersecurity programs from a career-readiness perspective.</li>
+    <li>Bridged academic outcomes with practical industry demands for cybersecurity professionals.</li>
+    <li><strong>Budget:</strong> £5,000.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 10 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 10</span>IntErA – Intelligent Detection of Cyber-Attacks on IT Infrastructures <span class="status done">Completed</span></h3>
+  <p><strong>Funding:</strong> German Federal Ministry — Research Grant. Total award value: €400,000.</p>
+  <p><strong>Institution:</strong> Kassel University (Germany).</p>
+  <p><strong>Period:</strong> 2014 – 2017.</p>
+  <p><strong>Role:</strong> Principal Investigator.</p>
+  <ul>
+    <li>Secured €400K funding from the German Ministry for adaptive intrusion detection research.</li>
+    <li>Proposed and built a prototype for pattern-based anomaly detection.</li>
+    <li><strong>Budget:</strong> €400,000.</li>
+  </ul>
+</div>
+
+<!-- ============ PROJECT 11 ============ -->
+<div class="project-block">
+  <h3><span class="pnum">Project 11</span>SecMonet – Research Project in Network Security <span class="status done">Completed</span></h3>
+  <p><strong>Funding:</strong> Research Grant. Total award value: €370,000.</p>
+  <p><strong>Institution:</strong> Kassel University (Germany).</p>
+  <p><strong>Period:</strong> 2011 – 2014.</p>
+  <p><strong>Role:</strong> Principal Researcher.</p>
+  <ul>
+    <li>Designed adaptive intrusion detection using ML and feature selection techniques.</li>
+    <li>Organised multiple international dissemination workshops and collaborations.</li>
+    <li><strong>Budget:</strong> €370,000.</li>
+  </ul>
+</div>
+
+<table class="summary">
+  <caption>Overview of the eleven research projects, their funding bodies, total values, and current status.</caption>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Project Title</th>
+      <th>Funding Body</th>
+      <th>Total Value</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="num">1</td>
+      <td>Hayat-Guard: Bilingual Edge-GenAI Platform for Diabetes Self-Management</td>
+      <td>QRDI Council (with HMC &amp; MoPH)</td>
+      <td>$350K (submitted)</td>
+      <td>Under Review</td>
+    </tr>
+    <tr>
+      <td class="num">2</td>
+      <td>Privacy and Safety of Teenagers Interacting with GenAI Chatbots</td>
+      <td>King's College London (Ph.D. Studentship)</td>
+      <td>Ph.D. Stipend (4 yrs)</td>
+      <td>Active</td>
+    </tr>
+    <tr>
+      <td class="num">3</td>
+      <td>Critical Software Vulnerability Discovery Using AI</td>
+      <td>Institutional Ph.D. Support</td>
+      <td>Ph.D. Stipend (4 yrs)</td>
+      <td>Starting Soon</td>
+    </tr>
+    <tr>
+      <td class="num">4</td>
+      <td>Unified AI-Driven Cyber Threat Intelligence and Autonomous SOC Platform (ASOCA)</td>
+      <td>Internal / Grant Preparation (QRDI, QNRF)</td>
+      <td>Time-Funded</td>
+      <td>Active</td>
+    </tr>
+    <tr>
+      <td class="num">5</td>
+      <td>Strategic Research Capacity Building &amp; Competitive Grant Portfolio</td>
+      <td>Multiple (QRDI, QNRF, UKRI, Industry)</td>
+      <td>$2M+ Submitted</td>
+      <td>Active</td>
+    </tr>
+    <tr>
+      <td class="num">6</td>
+      <td>CIREI: Smart Middleware for Integrating Assistive Technologies in Frailty Care</td>
+      <td>UKRI EMERGENCE</td>
+      <td>£80,000</td>
+      <td>Completed</td>
+    </tr>
+    <tr>
+      <td class="num">7</td>
+      <td>Blockchain in Trading &amp; Clearing: DLT Use Cases for National Stock Exchange Operations</td>
+      <td>Abu Dhabi Securities Exchange (ADX)</td>
+      <td>AED 200,000</td>
+      <td>Completed</td>
+    </tr>
+    <tr>
+      <td class="num">8</td>
+      <td>King's Undergraduate Research Fellowship</td>
+      <td>King's College London (Internal)</td>
+      <td>£10,000</td>
+      <td>Completed</td>
+    </tr>
+    <tr>
+      <td class="num">9</td>
+      <td>Evaluating the Effectiveness of Online Cybersecurity Programs</td>
+      <td>King's College London (Internal)</td>
+      <td>£5,000</td>
+      <td>Completed</td>
+    </tr>
+    <tr>
+      <td class="num">10</td>
+      <td>IntErA – Intelligent Detection of Cyber-Attacks on IT Infrastructures</td>
+      <td>German Federal Ministry</td>
+      <td>€400,000</td>
+      <td>Completed</td>
+    </tr>
+    <tr>
+      <td class="num">11</td>
+      <td>SecMonet – Research Project in Network Security</td>
+      <td>Research Grant (Kassel University)</td>
+      <td>€370,000</td>
+      <td>Completed</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="stats">
+  <div><strong>11</strong>Major Projects</div>
+  <div><strong>1</strong>Under Review</div>
+  <div><strong>3</strong>Active</div>
+  <div><strong>1</strong>Starting Soon</div>
+  <div><strong>6</strong>Completed</div>
+</div>
+
+</section>
+
+				
             </section>
 
             <section id="experience">
@@ -1157,7 +1533,8 @@ footer{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);colo
             </section>
 
 
-			<!-- ================= JOURNALS ================= -->
+<!-- ================= JOURNALS ================= -->
+<section id="Publications">
 <h2 class="section">
   <span><span class="num">1.</span>Journal Articles <span class="count">— 9 records</span></span>
 </h2>
@@ -1595,7 +1972,7 @@ footer{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);colo
 </li>
 
 </ol>
-
+</Section>
 
 
 			
@@ -1832,8 +2209,8 @@ footer{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);colo
                 <h3><i class="fas fa-chart-line"></i> Research Impact</h3>
                 <div class="impact-grid">
                     <div><div>20+</div><div>Years Experience</div></div>
-                    <div><div>50+</div><div>Publications</div></div>
-                    <div><div>€1M+</div><div>Research Grants</div></div>
+                    <div><div>100+</div><div>Supervision</div></div>
+                    <div><div>€2M+</div><div>Research Grants</div></div>
                 </div>
             </div>
 
