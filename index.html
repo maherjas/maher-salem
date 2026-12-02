@@ -32,6 +32,16 @@
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
+
+	/* Keep section headings clear of the fixed 72px topbar when scrolled to
+   (on refresh, on #hash navigation, or via goTo()). */
+html {
+  scroll-padding-top: 90px;      /* 72px topbar + 18px breathing room */
+}
+section {
+  scroll-margin-top: 90px;       /* fallback for scrollIntoView() calls */
+}
+	
 html,body{max-width:100%;overflow-x:hidden;}
 body{
     font-family:'Inter',sans-serif;
